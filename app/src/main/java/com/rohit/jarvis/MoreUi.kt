@@ -86,6 +86,7 @@ private fun PermLine(title: String, ok: Boolean, action: String, onClick: () -> 
 
 // ================================================================== PLAN
 
+@OptIn(ExperimentalMaterial3Api::class)
 @Composable
 internal fun PlanScreen(act: MainActivity) {
     var sub by remember { mutableIntStateOf(0) }
